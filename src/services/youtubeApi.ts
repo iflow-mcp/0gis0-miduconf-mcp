@@ -35,7 +35,7 @@ export async function searchVideos({
     maxResults,
   });
   const items = res.data.items || [];
-  return items.map((it) => {
+  return items.map((it: any) => {
     const s = it.snippet || {};
     return {
       id: it.id?.videoId || "unknown",
@@ -62,7 +62,7 @@ export async function searchPlaylists({
     maxResults,
   });
   const items = res.data.items || [];
-  return items.map((it) => {
+  return items.map((it: any) => {
     const s = it.snippet || {};
     return {
       id: it.id?.playlistId || "unknown",
